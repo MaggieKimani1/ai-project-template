@@ -1,6 +1,6 @@
 # Project Name
 
-One sentence: what it does and who it is for.
+Building measured AI agent systems
 
 ## Problem
 What pain does this solve? Why is it hard? (3 to 5 sentences)
